@@ -1,0 +1,35 @@
+
+[
+    {
+      "role": "User Training Personnel & System Support",
+      "organisation": "Afyanalytics",
+      "description": "Supporting the implementation and adoption of integrated digital health systems through user training, system implementation support and troubleshooting.",
+      "responsibilities": [
+        "Training users across different hospital departments.",
+        "Supporting system implementation and adoption.",
+        "Troubleshooting technical and workflow issues."
+      ],
+      "type": "Current Role"
+    },
+    {
+      "role": "Health Information Systems Exposure",
+      "organisation": "MedBoss 360 & Kenya EMR",
+      "description": "Practical exposure to digital health systems, including user training and supporting healthcare workflows.",
+      "responsibilities": [
+        "Supporting users of digital health systems.",
+        "Understanding electronic medical record workflows."
+      ],
+      "type": "Previous Experience"
+    },
+    {
+      "role": "ICT Experience",
+      "organisation": "Migori County Hospital",
+      "description": "Practical experience supporting ICT operations and digital health systems in a hospital environment.",
+      "responsibilities": [
+        "Supporting digital health system operations.",
+        "Assisting users with technical issues."
+      ],
+      "type": "Previous Experience"
+    }
+  ]
+  
