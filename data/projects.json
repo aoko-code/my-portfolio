@@ -5,7 +5,7 @@
       "category": "Web Application Development",
       "description": "A web application for reporting, tracking and managing Health Information System incidents.",
       "technologies": ["Python", "Flask", "SQLite"],
-      "image": "/assets/images/homepage.png",
+      "image": "assets/images/homepage.png",
       "imageAlt": "Dashboard showing reported HIS incidents, summary cards and incident trends",
       "link": "#"
     },
@@ -14,7 +14,7 @@
       "category": "Data Analytics",
       "description": "An analysis of synthetic hospital data to explore patient visits, departmental workload and healthcare trends.",
       "technologies": ["Python", "SQL", "Pandas"],
-      "image": "/assets/images/summarycards.png",
+      "image": "assets/images/summarycards.png",
       "imageAlt": "Hospital data analysis dashboard showing patient visits and departmental workload",
       "link": "#"
     }
