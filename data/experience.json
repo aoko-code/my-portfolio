@@ -2,7 +2,7 @@
 [
     {
       "role": "User Training Personnel & System Support",
-      "organisation": "Afyanalytics",
+      "organisation": "Afyaanalytics",
       "description": "Supporting the implementation and adoption of integrated digital health systems through user training, system implementation support and troubleshooting.",
       "responsibilities": [
         "Training users across different hospital departments.",
@@ -22,8 +22,8 @@
       "type": "Previous Experience"
     },
     {
-      "role": "ICT Experience",
-      "organisation": "Migori County Hospital",
+      "role": "Health IT Intern",
+      "organisation": "Migori County and Referall Hospital",
       "description": "Practical experience supporting ICT operations and digital health systems in a hospital environment.",
       "responsibilities": [
         "Supporting digital health system operations.",

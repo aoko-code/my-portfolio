@@ -1,14 +1,4 @@
 
-
-
-
-
-
-
-
-
-
-
 document.addEventListener("DOMContentLoaded", () => {
     loadProjects();
     loadSkills();
